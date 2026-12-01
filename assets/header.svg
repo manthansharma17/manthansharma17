@@ -18,7 +18,7 @@
       <stop offset="0.5" stop-color="#000" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="bigclip"><text x="600" y="208" text-anchor="middle" class="big" textLength="1160" lengthAdjust="spacingAndGlyphs">NIGHT SHIFT</text></clipPath>
+    <clipPath id="bigclip"><text x="600" y="208" text-anchor="middle" class="big" textLength="1160" lengthAdjust="spacingAndGlyphs">GIT KNIGHT</text></clipPath>
     <clipPath id="card"><rect width="1200" height="360" rx="14"/></clipPath>
   </defs>
 
@@ -36,7 +36,7 @@
     <rect width="1200" height="360" fill="url(#red)"/>
 
     <g class="flicker" fill="#0a0000" filter="url(#rough)">
-      <text x="600" y="208" text-anchor="middle" class="big" textLength="1160" lengthAdjust="spacingAndGlyphs">NIGHT SHIFT</text>
+      <text x="600" y="208" text-anchor="middle" class="big" textLength="1160" lengthAdjust="spacingAndGlyphs">GIT KNIGHT</text>
     </g>
 
     <g clip-path="url(#bigclip)" stroke="#c40808" fill="#c40808" opacity="0.85">

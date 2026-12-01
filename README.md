@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Git Knight — Manthan Sharma" />
+<img src="./assets/header.svg?v=3" width="100%" alt="Git Knight — Manthan Sharma" />
 
 <a href="https://github.com/manthansharma17">
   <img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=600&size=24&duration=2800&pause=900&color=FF2A2A&center=true&vCenter=true&width=720&lines=While+the+city+sleeps%2C+I+ship.;Full-stack+web+apps%2C+built+end+to+end.;3D+worlds+forged+in+Blender+%26+Unity.;Machines+that+learn.+Workflows+that+run+themselves." alt="Typing intro" />

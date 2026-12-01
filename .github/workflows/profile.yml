@@ -2,11 +2,12 @@ name: Update Profile README
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 1 * * *"
+    - cron: "30 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile.yml", "game/index.html"]
+    paths: [".github/workflows/profile.yml", "game/index.html", "scripts/update_profile.py"]
 
 permissions:
   contents: write
@@ -97,27 +98,22 @@ jobs:
         run: |
           gh api graphql -f login="$USER" -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel } } } } } }' > game/contributions.json
 
+      - name: Streak, contribution graph and recent activity
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "users/$USER/events/public?per_page=100" > events.json
+          python3 scripts/update_profile.py "$USER"
+          rm events.json
+
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: Update stats cards
-          file_pattern: assets/cards/*.svg game/contributions.json
-
-  activity:
-    needs: stats
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: Update recent activity
-          MAX_LINES: 6
+          commit_message: Update profile stats
+          file_pattern: assets/cards/*.svg game/contributions.json README.md
 
   space-shooter:
-    needs: activity
+    needs: stats
+    if: github.event.schedule != '30 */3 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6

@@ -90,6 +90,12 @@ const nightShift = {
 ## 🗞️ Latest Reports
 
 <!--START_SECTION:activity-->
+1. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 30 Nov</sub>
+2. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 29 Nov</sub>
+3. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 28 Nov</sub>
+4. ⭐ Starred [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) <sub>· 28 Nov</sub>
+5. ⚡ Pushed 7 times to [components](https://github.com/manthansharma17/components) <sub>· 27 Nov</sub>
+6. ⚡ Pushed 7 times to [components](https://github.com/manthansharma17/components) <sub>· 26 Nov</sub>
 <!--END_SECTION:activity-->
 
 ## 🗂️ Case Files

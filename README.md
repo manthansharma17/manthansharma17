@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Manthan Sharma — the night shift developer" />
+<img src="./assets/header.svg" width="100%" alt="Git Knight — Manthan Sharma" />
 
 <a href="https://github.com/manthansharma17">
   <img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=600&size=24&duration=2800&pause=900&color=FF2A2A&center=true&vCenter=true&width=720&lines=While+the+city+sleeps%2C+I+ship.;Full-stack+web+apps%2C+built+end+to+end.;3D+worlds+forged+in+Blender+%26+Unity.;Machines+that+learn.+Workflows+that+run+themselves." alt="Typing intro" />
@@ -66,12 +66,12 @@ const nightShift = {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=manthansharma17&hide_border=true&background=0A0A0A&ring=E3162B&fire=E3162B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E3162B&sideLabels=BFBFBF&dates=7A7A7A&stroke=2A2A2A" alt="Contribution streak" width="49%" />
+<img src="./assets/cards/streak.svg" alt="Contribution streak" width="49%" />
 <img src="./assets/cards/stats.svg" alt="GitHub stats" width="49%" />
 
 <img src="./assets/cards/top-langs.svg" alt="Top languages" width="40%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manthansharma17&hide_border=true&bg_color=0A0A0A&color=BFBFBF&line=E3162B&point=FFFFFF&title_color=E3162B&area=true&area_color=E3162B" alt="Contribution activity graph" width="100%" />
+<img src="./assets/cards/activity-graph.svg" alt="Contribution graph, last 31 days" width="100%" />
 
 </div>
 

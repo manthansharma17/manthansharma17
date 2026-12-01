@@ -206,12 +206,12 @@
 
     <g fill="#0a0000">
       <text x="40" y="262" class="kicker">THE DEVELOPER</text>
-      <text x="40" y="322" class="name">MANTHAN SHARMA</text>
+      <text x="40" y="322" class="name" textLength="440" lengthAdjust="spacingAndGlyphs">MANTHAN SHARMA</text>
 
-      <text x="520" y="252" class="body">Full-stack engineer by day, builder by night.</text>
-      <text x="520" y="272" class="body">Web apps end to end. 3D worlds in Blender and Unity.</text>
-      <text x="520" y="292" class="body">Machine-learning models. Automation with n8n and Docker.</text>
-      <text x="520" y="324" class="mono">FULL-STACK / 3D / AI-ML / AUTOMATION</text>
+      <text x="560" y="252" class="body">Full-stack engineer by day, builder by night.</text>
+      <text x="560" y="272" class="body">Web apps end to end. 3D worlds in Blender and Unity.</text>
+      <text x="560" y="292" class="body">Machine-learning models. Automation with n8n and Docker.</text>
+      <text x="560" y="324" class="mono">FULL-STACK / 3D / AI-ML / AUTOMATION</text>
 
       <g transform="translate(1030 250)">
         <rect x="0" width="3" height="56"/><rect x="6" width="1" height="56"/><rect x="10" width="4" height="56"/>

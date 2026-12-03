@@ -90,12 +90,12 @@ const nightShift = {
 ## 🗞️ Latest Reports
 
 <!--START_SECTION:activity-->
-1. ⚡ Pushed 8 times to [components](https://github.com/manthansharma17/components) <sub>· 01 Dec</sub>
-2. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 30 Nov</sub>
-3. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 29 Nov</sub>
-4. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 28 Nov</sub>
-5. ⭐ Starred [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) <sub>· 28 Nov</sub>
-6. ⚡ Pushed 7 times to [components](https://github.com/manthansharma17/components) <sub>· 27 Nov</sub>
+1. 🔀 Merged PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+2. 🔀 Opened PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+3. 🔀 Merged PR [#4](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+4. 🔀 Opened PR [#4](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+5. 🐞 Closed issue [#3](https://github.com/manthansharma17/construction/issues/3) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+6. 🐞 Opened issue [#3](https://github.com/manthansharma17/construction/issues/3) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
 <!--END_SECTION:activity-->
 
 ## 🗂️ Case Files

@@ -90,12 +90,12 @@ const nightShift = {
 ## 🗞️ Latest Reports
 
 <!--START_SECTION:activity-->
-1. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 05 Dec</sub>
-2. ⚡ Pushed code to [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
-3. 🔀 Merged PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
-4. 🔀 Opened PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
-5. 🌿 Created branch `chore/site-url` in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
-6. 🔀 Merged PR [#4](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+1. ⚡ Pushed 3 times to [components](https://github.com/manthansharma17/components) <sub>· 05 Dec</sub>
+2. ⚡ Pushed 2 times to [components](https://github.com/manthansharma17/components) <sub>· 04 Dec</sub>
+3. ⚡ Pushed code to [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+4. 🔀 Merged PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+5. 🔀 Opened PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
+6. 🌿 Created branch `chore/site-url` in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
 <!--END_SECTION:activity-->
 
 ## 🗂️ Case Files

@@ -91,7 +91,7 @@ const nightShift = {
 
 <!--START_SECTION:activity-->
 1. ⚡ Pushed 7 times to [components](https://github.com/manthansharma17/components) <sub>· 06 Dec</sub>
-2. ⚡ Pushed 3 times to [components](https://github.com/manthansharma17/components) <sub>· 05 Dec</sub>
+2. ⚡ Pushed 5 times to [components](https://github.com/manthansharma17/components) <sub>· 05 Dec</sub>
 3. ⚡ Pushed 3 times to [components](https://github.com/manthansharma17/components) <sub>· 04 Dec</sub>
 4. ⚡ Pushed code to [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>
 5. 🔀 Merged PR [#5](None) in [construction](https://github.com/manthansharma17/construction) <sub>· 03 Dec</sub>

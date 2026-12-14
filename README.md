@@ -90,7 +90,7 @@ const nightShift = {
 ## 🗞️ Latest Reports
 
 <!--START_SECTION:activity-->
-1. ⚡ Pushed 7 times to [components](https://github.com/manthansharma17/components) <sub>· 12 Dec</sub>
+1. ⚡ Pushed 11 times to [components](https://github.com/manthansharma17/components) <sub>· 12 Dec</sub>
 2. ⚡ Pushed 4 times to [components](https://github.com/manthansharma17/components) <sub>· 11 Dec</sub>
 3. ⚡ Pushed 4 times to [components](https://github.com/manthansharma17/components) <sub>· 10 Dec</sub>
 4. ⚡ Pushed 10 times to [components](https://github.com/manthansharma17/components) <sub>· 08 Dec</sub>
